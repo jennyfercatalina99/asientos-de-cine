@@ -3,7 +3,11 @@
     <type>org.netbeans.modules.java.j2seproject</type>
     <configuration>
         <data xmlns="http://www.netbeans.org/ns/j2se-project/3">
+<<<<<<< HEAD
             <name>deberSem12asientos</name>
+=======
+            <name>Debersem11</name>
+>>>>>>> bfd167fd4ebe280846761e6a5b2903af783190fc
             <source-roots>
                 <root id="src.dir"/>
             </source-roots>
